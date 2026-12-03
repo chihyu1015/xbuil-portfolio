@@ -31,3 +31,15 @@ React 19、TypeScript 5.7、Vite 6、Tailwind CSS 4、React Router 7、i18next�
 ## Release verification / 發布驗證
 
 2026-11-26: the public demo was switched to the CI-passing release. Recorded local acceptance: 3,523 tests across 457 files; 42/42 mock browser E2E checks; production dependency audit reported zero known advisories at release time. Hosted runtime and cloud AI are not certified; development dependency advisories remain. Public browser role-by-role retesting is pending.
+
+## 最新工程展示（2026-12-03）
+
+Phase 4 私人開發分支已同步，據 CI 回報 476 個測試檔案、3,662 個測試通過。公開 Demo 仍為較早版本。Phase 5 本機 IC-1 有條件通過，尚未發布。
+
+| 主題 | 文件 |
+|---|---|
+| 隱私與權限 | [Security & Privacy](SECURITY_PRIVACY.md) |
+| AI 架構 | [AI Architecture](AI_ARCHITECTURE.md) |
+| AI 使用、Token 與成本 | [AI Usage & Cost](AI_USAGE_COST.md) |
+| 測試資料與方法 | [Testing](TESTING.md) |
+| Phase 4 變更 | [Changelog](PHASE4_CHANGELOG.md) |
