@@ -37,3 +37,13 @@ This repository contains public-facing documentation only. Application source co
 ## Release verification / 發布驗證
 
 2026-11-26: the public demo was switched to the CI-passing release. Recorded local acceptance: 3,523 tests across 457 files; 42/42 mock browser E2E checks; production dependency audit reported zero known advisories at release time. Hosted runtime and cloud AI are not certified; development dependency advisories remain. Public browser role-by-role retesting is pending.
+
+## Engineering portfolio update — 2026-12-03
+
+The private Phase 4 engineering branch has been published with reported passing CI (476 test files, 3,662 tests). The public demo remains an earlier release. Phase 5 IC-1 has conditional local acceptance only; it is not deployed.
+
+- [Security, privacy and permissions](SECURITY_PRIVACY.md)
+- [AI architecture and capability status](AI_ARCHITECTURE.md)
+- [AI usage, tokens and cost model](AI_USAGE_COST.md)
+- [Testing strategy and synthetic data examples](TESTING.md)
+- [Phase 4 engineering changelog](PHASE4_CHANGELOG.md)
