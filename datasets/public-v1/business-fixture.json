@@ -1,0 +1,5981 @@
+{
+  "meta": {
+    "title": "XBuil public synthetic QA sample v1",
+    "source": "GB26 fictional business fixture, selected and sanitized",
+    "seed": 20261128,
+    "months": [
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "currency": "USD",
+    "importStatus": "Reference fixture only; application Excel/import compatibility not verified."
+  },
+  "companies": [
+    {
+      "id": "GB26-CO-A",
+      "name": "Golden Builders Alpha (fictional)",
+      "timeZone": "America/Los_Angeles",
+      "currency": "USD",
+      "status": "active"
+    },
+    {
+      "id": "GB26-CO-B",
+      "name": "Golden Builders Beta (fictional)",
+      "timeZone": "Asia/Taipei",
+      "currency": "USD",
+      "status": "active"
+    },
+    {
+      "id": "GB26-CO-C",
+      "name": "Golden Builders Gamma (fictional)",
+      "timeZone": "Australia/Lord_Howe",
+      "currency": "USD",
+      "status": "active"
+    }
+  ],
+  "people": [
+    {
+      "id": "GB26-U-A-ADM",
+      "displayName": "Admin A (fictional)",
+      "personKind": "staff"
+    },
+    {
+      "id": "GB26-U-A-OWN",
+      "displayName": "Owner A (fictional client)",
+      "personKind": "client"
+    },
+    {
+      "id": "GB26-U-B-ADM",
+      "displayName": "Admin B (fictional)",
+      "personKind": "staff"
+    },
+    {
+      "id": "GB26-U-B-OWN",
+      "displayName": "Owner B (fictional client)",
+      "personKind": "client"
+    },
+    {
+      "id": "GB26-U-C-ADM",
+      "displayName": "Admin C (fictional)",
+      "personKind": "staff"
+    },
+    {
+      "id": "GB26-U-C-OWN",
+      "displayName": "Owner C (fictional client)",
+      "personKind": "client"
+    },
+    {
+      "id": "GB26-W-A01",
+      "displayName": "Worker A01 (fictional)",
+      "personKind": "field_worker"
+    },
+    {
+      "id": "GB26-W-A02",
+      "displayName": "Worker A02 (fictional)",
+      "personKind": "field_worker"
+    },
+    {
+      "id": "GB26-W-A03",
+      "displayName": "Worker A03 (fictional)",
+      "personKind": "field_worker"
+    },
+    {
+      "id": "GB26-W-A04",
+      "displayName": "Worker A04 (fictional)",
+      "personKind": "field_worker"
+    },
+    {
+      "id": "GB26-W-A05",
+      "displayName": "Worker A05 (fictional)",
+      "personKind": "field_worker"
+    },
+    {
+      "id": "GB26-W-B01",
+      "displayName": "Worker B01 (fictional)",
+      "personKind": "field_worker"
+    },
+    {
+      "id": "GB26-W-B02",
+      "displayName": "Worker B02 (fictional)",
+      "personKind": "field_worker"
+    },
+    {
+      "id": "GB26-W-C01",
+      "displayName": "Worker C01 (fictional)",
+      "personKind": "field_worker"
+    },
+    {
+      "id": "GB26-W-C02",
+      "displayName": "Worker C02 (fictional)",
+      "personKind": "field_worker"
+    },
+    {
+      "id": "GB26-W-X01",
+      "displayName": "Worker X01 (fictional, two companies)",
+      "personKind": "field_worker"
+    },
+    {
+      "id": "GB26-S-A01",
+      "displayName": "Staff A01 (fictional)",
+      "personKind": "staff"
+    },
+    {
+      "id": "GB26-S-A02",
+      "displayName": "Staff A02 (fictional, hired mid-Oct)",
+      "personKind": "staff"
+    },
+    {
+      "id": "GB26-S-B01",
+      "displayName": "Staff B01 (fictional)",
+      "personKind": "staff"
+    }
+  ],
+  "projects": [
+    {
+      "id": "GB26-P-A1",
+      "companyId": "GB26-CO-A",
+      "name": "GB Harbor Warehouse",
+      "status": "active",
+      "start": "2026-08-01",
+      "end": "2027-02-28",
+      "contractTotal": 480000,
+      "ownerId": "GB26-U-A-OWN"
+    },
+    {
+      "id": "GB26-P-A2",
+      "companyId": "GB26-CO-A",
+      "name": "GB Clinic Retrofit",
+      "status": "active",
+      "start": "2026-09-01",
+      "end": "2027-01-31",
+      "contractTotal": 265000.5,
+      "ownerId": "GB26-U-A-OWN"
+    },
+    {
+      "id": "GB26-P-A3",
+      "companyId": "GB26-CO-A",
+      "name": "GB Library Roof",
+      "status": "completed",
+      "start": "2026-09-01",
+      "end": "2026-10-31",
+      "contractTotal": 99999.99,
+      "ownerId": "GB26-U-A-OWN"
+    },
+    {
+      "id": "GB26-P-A4",
+      "companyId": "GB26-CO-A",
+      "name": "GB Riverside Lofts",
+      "status": "planning",
+      "start": "2027-01-04",
+      "end": "2027-12-17",
+      "contractTotal": 0,
+      "ownerId": null
+    },
+    {
+      "id": "GB26-P-B1",
+      "companyId": "GB26-CO-B",
+      "name": "GB Tower Core",
+      "status": "active",
+      "start": "2026-08-15",
+      "end": "2027-06-30",
+      "contractTotal": 1250000,
+      "ownerId": "GB26-U-B-OWN"
+    },
+    {
+      "id": "GB26-P-B2",
+      "companyId": "GB26-CO-B",
+      "name": "GB Garage",
+      "status": "on_hold",
+      "start": "2026-10-01",
+      "end": "2026-12-15",
+      "contractTotal": 73000,
+      "ownerId": "GB26-U-B-OWN"
+    },
+    {
+      "id": "GB26-P-C1",
+      "companyId": "GB26-CO-C",
+      "name": "GB Island Pavilion",
+      "status": "active",
+      "start": "2026-09-01",
+      "end": "2027-03-31",
+      "contractTotal": 88000,
+      "ownerId": "GB26-U-C-OWN"
+    }
+  ],
+  "projectAssignments": [
+    {
+      "id": "GB26-AS-A01-A1",
+      "projectId": "GB26-P-A1",
+      "memberId": "GB26-W-A01",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-A01-A2",
+      "projectId": "GB26-P-A2",
+      "memberId": "GB26-W-A01",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-A02-A1",
+      "projectId": "GB26-P-A1",
+      "memberId": "GB26-W-A02",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-A03-A1",
+      "projectId": "GB26-P-A1",
+      "memberId": "GB26-W-A03",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-A03-A2",
+      "projectId": "GB26-P-A2",
+      "memberId": "GB26-W-A03",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-A04-A3",
+      "projectId": "GB26-P-A3",
+      "memberId": "GB26-W-A04",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-A05-A2",
+      "projectId": "GB26-P-A2",
+      "memberId": "GB26-W-A05",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-A05-A3",
+      "projectId": "GB26-P-A3",
+      "memberId": "GB26-W-A05",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-B01-B1",
+      "projectId": "GB26-P-B1",
+      "memberId": "GB26-W-B01",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-B02-B1",
+      "projectId": "GB26-P-B1",
+      "memberId": "GB26-W-B02",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-B02-B2",
+      "projectId": "GB26-P-B2",
+      "memberId": "GB26-W-B02",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-C01-C1",
+      "projectId": "GB26-P-C1",
+      "memberId": "GB26-W-C01",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-C02-C1",
+      "projectId": "GB26-P-C1",
+      "memberId": "GB26-W-C02",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-X01-A1",
+      "projectId": "GB26-P-A1",
+      "memberId": "GB26-W-X01",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    },
+    {
+      "id": "GB26-AS-X01-B1",
+      "projectId": "GB26-P-B1",
+      "memberId": "GB26-W-X01",
+      "role": "worker",
+      "from": "2026-09-01",
+      "to": null
+    }
+  ],
+  "attendance": [
+    {
+      "id": "GB26-L-A01-A1-2026-09-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-01",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-02",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-09-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-02",
+      "minutes": 120,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-03",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-09-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-04",
+      "minutes": 479,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-08",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-09-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-08",
+      "minutes": 360,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-09",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-09-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-10",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-11",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-15",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-09-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-16",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-17",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-17",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-18",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-09-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-18",
+      "minutes": 301,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-09-22",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-22",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-23",
+      "minutes": 479,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-24",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-24",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-09-24",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-24",
+      "minutes": 360,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-25",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-25",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-29",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-29",
+      "minutes": 481,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-09-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-30",
+      "minutes": 240,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-09-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-09-30",
+      "minutes": 241,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-01",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-02",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-03",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-04",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-08",
+      "minutes": 479,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-09",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-10",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-11",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-15",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-16",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-17",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-17",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-18",
+      "minutes": 480,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-22",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-22",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-23",
+      "minutes": 541,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-24",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-24",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-25",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-25",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-29",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-29",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-09-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-09-30",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-01",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-02",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-09-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-02",
+      "minutes": 120,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-03",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-09-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-04",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-08",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-09-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-08",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-09",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-09-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-10",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-11",
+      "minutes": 481,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-15",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-09-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-16",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-17",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-17",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-18",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-09-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-18",
+      "minutes": 299,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-09-22",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-22",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-23",
+      "minutes": 300,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-24",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-24",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-09-24",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-24",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-25",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-25",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-29",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-29",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-09-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-30",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-09-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-09-30",
+      "minutes": 239,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-01",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-02",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-03",
+      "minutes": 300,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-04",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-08",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-09",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-10",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-11",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-15",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-16",
+      "minutes": 300,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-17",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-17",
+      "minutes": 481,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-18",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-22",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-22",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-23",
+      "minutes": 481,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-24",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-24",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-25",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-25",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-29",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-29",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-09-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-09-30",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-01",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-02",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-09-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-02",
+      "minutes": 210,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-03",
+      "minutes": 390,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-09-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-04",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-08",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-09-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-08",
+      "minutes": 239,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-09",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-09-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-10",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-11",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-15",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-09-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-16",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-17",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-17",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-18",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-09-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-18",
+      "minutes": 60,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-09-22",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-22",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-23",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-24",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-24",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-09-24",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-24",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-25",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-25",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-29",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-29",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-09-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-30",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-09-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-09-30",
+      "minutes": 60,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-01",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-01",
+      "minutes": 540,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-02",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-02",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-03",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-03",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-04",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-04",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-08",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-08",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-09",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-09",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-10",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-10",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-11",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-11",
+      "minutes": 540,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-15",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-15",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-16",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-16",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-17",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-17",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-18",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-18",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-22",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-22",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-23",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-23",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-24",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-24",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-25",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-25",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-29",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-29",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-09-30",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-09-30",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-01",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-01",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-02",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-02",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-09-02",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-02",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-03",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-03",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-09-04",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-04",
+      "minutes": 390,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-08",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-08",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-09-08",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-08",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-09",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-09",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-09-10",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-10",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-11",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-11",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-15",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-15",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-09-16",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-16",
+      "minutes": 510,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-17",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-17",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-18",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-18",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-09-18",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-18",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-09-22",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-22",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-23",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-23",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-24",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-24",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-09-24",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-24",
+      "minutes": 210,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-25",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-25",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-29",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-29",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-09-30",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-30",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-09-30",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-09-30",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-01",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-01",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-02",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-02",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-03",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-03",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-04",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-04",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-08",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-08",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-09",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-09",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-10",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-10",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-11",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-11",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-15",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-15",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-16",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-16",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-17",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-17",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-18",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-18",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-22",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-22",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-23",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-23",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-24",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-24",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-25",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-25",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-29",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-29",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-09-30",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-09-30",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-01",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-01",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-02",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-02",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-03",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-03",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-04",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-04",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-08",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-08",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-09",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-09",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-10",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-10",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-11",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-11",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-15",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-15",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-16",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-16",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-17",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-17",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-18",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-18",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-22",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-22",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-23",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-23",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-24",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-24",
+      "minutes": 390,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-25",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-25",
+      "minutes": 510,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-29",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-29",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-09-30",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-09-30",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-09-01",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-01",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-09-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-02",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-09-03",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-03",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-09-07",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-07",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-09-08",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-08",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-09-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-09",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-09-10",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-10",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-09-14",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-14",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-09-15",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-15",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-09-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-16",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-09-17",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-17",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-09-21",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-21",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-09-22",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-22",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-09-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-23",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-09-24",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-24",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-09-28",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-28",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-09-29",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-29",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-09-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-09-30",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-01",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-02",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-10-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-02",
+      "minutes": 90,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-05",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-10-06",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-06",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-08",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-10-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-08",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-09",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-10-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-12",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-13",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-13",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-15",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-10-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-16",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-19",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-20",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-20",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-10-20",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-20",
+      "minutes": 181,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-10-22",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-22",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-23",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-26",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-26",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-10-26",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-26",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-27",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-27",
+      "minutes": 539,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-29",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-29",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-10-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-30",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-10-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-10-30",
+      "minutes": 60,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-01",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-02",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-05",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-06",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-06",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-08",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-09",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-12",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-13",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-13",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-15",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-16",
+      "minutes": 540,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-19",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-20",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-20",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-22",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-22",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-23",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-26",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-26",
+      "minutes": 479,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-27",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-27",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-29",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-29",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-30",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-01",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-02",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-10-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-02",
+      "minutes": 210,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-05",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-10-06",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-06",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-08",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-10-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-08",
+      "minutes": 179,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-09",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-10-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-12",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-13",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-13",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-15",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-10-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-16",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-19",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-20",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-20",
+      "minutes": 240,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-10-20",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-20",
+      "minutes": 299,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-10-22",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-22",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-23",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-26",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-26",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-10-26",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-26",
+      "minutes": 361,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-27",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-27",
+      "minutes": 600,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-29",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-29",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-10-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-30",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-10-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-10-30",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-01",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-02",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-05",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-06",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-06",
+      "minutes": 481,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-08",
+      "minutes": 481,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-09",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-12",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-13",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-13",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-15",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-16",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-19",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-20",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-20",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-22",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-22",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-23",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-26",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-26",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-27",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-27",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-29",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-29",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-10-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-10-30",
+      "minutes": 510,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-01",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-02",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-10-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-02",
+      "minutes": 181,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-05",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-10-06",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-06",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-08",
+      "minutes": 300,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-10-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-08",
+      "minutes": 181,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-09",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-10-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-12",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-13",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-13",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-15",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-10-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-16",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-19",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-20",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-20",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-10-20",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-20",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-10-22",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-22",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-23",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-23",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-26",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-26",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-10-26",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-26",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-27",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-27",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-29",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-29",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-10-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-30",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-10-30",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-10-30",
+      "minutes": 120,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-01",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-01",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-02",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-02",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-05",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-05",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-06",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-06",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-08",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-08",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-09",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-09",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-12",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-12",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-13",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-13",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-15",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-15",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-16",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-16",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-19",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-19",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-20",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-20",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-22",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-22",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-23",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-23",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-26",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-26",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-27",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-27",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-29",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-29",
+      "minutes": 660,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-10-30",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-10-30",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-01",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-01",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-02",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-02",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-10-02",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-02",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-05",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-05",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-10-06",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-06",
+      "minutes": 541,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-08",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-08",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-10-08",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-08",
+      "minutes": 299,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-09",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-09",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-10-12",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-12",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-13",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-13",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-15",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-15",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-10-16",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-16",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-19",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-19",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-20",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-20",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-10-20",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-20",
+      "minutes": 270,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-10-22",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-22",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-23",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-23",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-26",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-26",
+      "minutes": 240,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-10-26",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-26",
+      "minutes": 241,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-27",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-27",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-29",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-29",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-10-30",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-30",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-10-30",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-10-30",
+      "minutes": 360,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-01",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-01",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-02",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-02",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-05",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-05",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-06",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-06",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-08",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-08",
+      "minutes": 300,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-09",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-09",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-12",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-12",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-13",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-13",
+      "minutes": 479,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-15",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-15",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-16",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-16",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-19",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-19",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-20",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-20",
+      "minutes": 300,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-22",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-22",
+      "minutes": 539,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-23",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-23",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-26",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-26",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-27",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-27",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-29",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-29",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-10-30",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-10-30",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-01",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-01",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-02",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-02",
+      "minutes": 420,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-05",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-05",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-06",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-06",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-08",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-08",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-09",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-09",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-12",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-12",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-13",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-13",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-15",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-15",
+      "minutes": 479,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-16",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-16",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-19",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-19",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-20",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-20",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-22",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-22",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-23",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-23",
+      "minutes": 540,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-26",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-26",
+      "minutes": 539,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-27",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-27",
+      "minutes": 300,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-29",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-29",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-30",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-30",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-10-01",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-01",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-10-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-05",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-10-06",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-06",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-10-07",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-07",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-10-08",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-08",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-10-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-12",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-10-13",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-13",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-10-14",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-14",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-10-15",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-15",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-10-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-19",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-10-20",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-20",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-10-21",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-21",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-10-22",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-22",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-10-26",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-26",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-10-27",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-27",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-10-28",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-28",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-10-29",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-10-29",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-11-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-02",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-11-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-03",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-11-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-03",
+      "minutes": 241,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-11-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-04",
+      "minutes": 420,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-11-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-05",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-11-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-09",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-11-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-09",
+      "minutes": 359,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-11-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-10",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-11-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-11",
+      "minutes": 481,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-11-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-12",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-11-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-16",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-11-17",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-17",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-11-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-18",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A1-2026-11-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-19",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A01-A2-2026-11-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A01",
+      "date": "2026-11-19",
+      "minutes": 360,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-02",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-03",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-04",
+      "minutes": 390,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-05",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-09",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-10",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-11",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-12",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-16",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-17",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-17",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-18",
+      "minutes": 541,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-11-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-11-19",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-11-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-02",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-11-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-03",
+      "minutes": 180,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-11-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-03",
+      "minutes": 420,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-11-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-04",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-11-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-05",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-11-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-09",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-11-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-09",
+      "minutes": 60,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-11-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-10",
+      "minutes": 300,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-11-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-11",
+      "minutes": 539,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-11-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-12",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-11-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-16",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-11-17",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-17",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-11-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-18",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-11-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-19",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A2-2026-11-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-19",
+      "minutes": 301,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-02",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-03",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-04",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-05",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-09",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-10",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-11",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-12",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-16",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-17",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-17",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-18",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A04-A3-2026-11-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A04",
+      "date": "2026-11-19",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-11-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-02",
+      "minutes": 481,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-11-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-03",
+      "minutes": 240,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-11-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-03",
+      "minutes": 420,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-11-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-04",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-11-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-05",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-11-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-09",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-11-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-09",
+      "minutes": 241,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-11-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-10",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-11-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-11",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-11-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-12",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-11-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-16",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-11-17",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-17",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-11-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-18",
+      "minutes": 481,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-A05-A2-2026-11-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-19",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A05-A3-2026-11-19",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "workerId": "GB26-W-A05",
+      "date": "2026-11-19",
+      "minutes": 180,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-02",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-02",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-03",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-03",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-04",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-04",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-05",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-05",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-09",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-09",
+      "minutes": 450,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-10",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-10",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-11",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-11",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-12",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-12",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-16",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-16",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-17",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-17",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-18",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-18",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B01-B1-2026-11-19",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B01",
+      "date": "2026-11-19",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-11-02",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-02",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-11-03",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-03",
+      "minutes": 240,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-11-03",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-03",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-11-04",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-04",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-11-05",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-05",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-11-09",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-09",
+      "minutes": 180,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-11-09",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-09",
+      "minutes": 120,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-11-10",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-10",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-11-11",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-11",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-11-12",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-12",
+      "minutes": 450,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-11-16",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-16",
+      "minutes": 541,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-11-17",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-17",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-11-18",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-18",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-B02-B1-2026-11-19",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-19",
+      "minutes": 180,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-B02-B2-2026-11-19",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "workerId": "GB26-W-B02",
+      "date": "2026-11-19",
+      "minutes": 330,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-02",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-02",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-03",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-03",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-04",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-04",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-05",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-05",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-09",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-09",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-10",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-10",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-11",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-11",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-12",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-12",
+      "minutes": 390,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-16",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-16",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-17",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-17",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-18",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-18",
+      "minutes": 540,
+      "approvalState": "pending"
+    },
+    {
+      "id": "GB26-L-C01-C1-2026-11-19",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C01",
+      "date": "2026-11-19",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-02",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-02",
+      "minutes": 481,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-03",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-03",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-04",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-04",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-05",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-05",
+      "minutes": 450,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-09",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-09",
+      "minutes": 539,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-10",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-10",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-11",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-11",
+      "minutes": 479,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-12",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-12",
+      "minutes": 481,
+      "approvalState": "returned"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-16",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-16",
+      "minutes": 660,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-17",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-17",
+      "minutes": 420,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-18",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-18",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-11-19",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-11-19",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-11-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-02",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-11-03",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-03",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-11-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-04",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-11-05",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-05",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-11-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-09",
+      "minutes": 600,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-11-10",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-10",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-11-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-11",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-11-12",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-12",
+      "minutes": 300,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-11-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-16",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-11-17",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-17",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-A1-2026-11-18",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-18",
+      "minutes": 540,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-X01-B1-2026-11-19",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "workerId": "GB26-W-X01",
+      "date": "2026-11-19",
+      "minutes": 510,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A03-A1-2026-11-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A03",
+      "date": "2026-11-01",
+      "minutes": 1490,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-A02-A1-2026-10-31",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "workerId": "GB26-W-A02",
+      "date": "2026-10-31",
+      "minutes": 480,
+      "approvalState": "approved"
+    },
+    {
+      "id": "GB26-L-C02-C1-2026-10-04",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "workerId": "GB26-W-C02",
+      "date": "2026-10-04",
+      "minutes": 1400,
+      "approvalState": "approved"
+    }
+  ],
+  "quotations": [
+    {
+      "id": "GB26-Q-A1",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "status": "accepted",
+      "issuedAt": "2026-08-10",
+      "items": [
+        {
+          "name": "Slab",
+          "quantity": 1,
+          "unitPrice": 300000
+        },
+        {
+          "name": "Steel frame",
+          "quantity": 2,
+          "unitPrice": 90000
+        }
+      ]
+    },
+    {
+      "id": "GB26-Q-A2",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "status": "accepted",
+      "issuedAt": "2026-08-20",
+      "items": [
+        {
+          "name": "Retrofit works",
+          "quantity": 1,
+          "unitPrice": 265000.495
+        },
+        {
+          "name": "Sealant (rounding trap)",
+          "quantity": 1,
+          "unitPrice": 0.005
+        }
+      ]
+    },
+    {
+      "id": "GB26-Q-A3",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "status": "accepted",
+      "issuedAt": "2026-08-25",
+      "items": [
+        {
+          "name": "Roof membrane",
+          "quantity": 3,
+          "unitPrice": 33333.33
+        }
+      ]
+    },
+    {
+      "id": "GB26-Q-B1",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "status": "accepted",
+      "issuedAt": "2026-08-01",
+      "items": [
+        {
+          "name": "Core walls",
+          "quantity": 1,
+          "unitPrice": 1250000
+        }
+      ]
+    },
+    {
+      "id": "GB26-Q-B3",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B2",
+      "status": "rejected",
+      "issuedAt": "2026-09-15",
+      "items": [
+        {
+          "name": "Ramp rework",
+          "quantity": 7,
+          "unitPrice": 10.005
+        }
+      ]
+    },
+    {
+      "id": "GB26-Q-C1",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "status": "sent",
+      "issuedAt": "2026-09-02",
+      "items": [
+        {
+          "name": "Pavilion",
+          "quantity": 1,
+          "unitPrice": 88000
+        },
+        {
+          "name": "Rounding probe",
+          "quantity": 3,
+          "unitPrice": 1.005
+        }
+      ]
+    }
+  ],
+  "contracts": [
+    {
+      "id": "GB26-CT-A1",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "kind": "owner",
+      "sourceQuoteId": "GB26-Q-A1",
+      "status": "active",
+      "originalAmount": 480000,
+      "signedAt": "2026-08-15",
+      "retentionPercent": 5
+    },
+    {
+      "id": "GB26-CT-A2",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "kind": "owner",
+      "sourceQuoteId": "GB26-Q-A2",
+      "status": "active",
+      "originalAmount": 265000.5,
+      "signedAt": "2026-08-25",
+      "retentionPercent": 0
+    },
+    {
+      "id": "GB26-CT-A3",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "kind": "owner",
+      "sourceQuoteId": "GB26-Q-A3",
+      "status": "completed",
+      "originalAmount": 99999.99,
+      "signedAt": "2026-08-30",
+      "retentionPercent": 10
+    },
+    {
+      "id": "GB26-CT-B1",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "kind": "owner",
+      "sourceQuoteId": "GB26-Q-B1",
+      "status": "active",
+      "originalAmount": 1250000,
+      "signedAt": "2026-08-10",
+      "retentionPercent": 5
+    }
+  ],
+  "contractChanges": [
+    {
+      "id": "GB26-CC-A1-1",
+      "contractId": "GB26-CT-A1",
+      "status": "approved",
+      "delta": 12000,
+      "approvedAt": "2026-10-02"
+    },
+    {
+      "id": "GB26-CC-A1-2",
+      "contractId": "GB26-CT-A1",
+      "status": "approved",
+      "delta": -2500.25,
+      "approvedAt": "2026-10-20"
+    },
+    {
+      "id": "GB26-CC-A1-3",
+      "contractId": "GB26-CT-A1",
+      "status": "pending",
+      "delta": 7000,
+      "approvedAt": null
+    },
+    {
+      "id": "GB26-CC-A2-1",
+      "contractId": "GB26-CT-A2",
+      "status": "rejected",
+      "delta": 999.99,
+      "approvedAt": null
+    },
+    {
+      "id": "GB26-CC-B1-1",
+      "contractId": "GB26-CT-B1",
+      "status": "approved",
+      "delta": 0.01,
+      "approvedAt": "2026-11-03"
+    }
+  ],
+  "subcontracts": [
+    {
+      "id": "GB26-SC-A1",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "status": "active",
+      "contractAmount": 45000,
+      "retentionAmount": 2250,
+      "fulfillmentPercent": 40
+    },
+    {
+      "id": "GB26-SC-A2",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "status": "active",
+      "contractAmount": 18000.75,
+      "retentionAmount": 0,
+      "fulfillmentPercent": 25
+    },
+    {
+      "id": "GB26-SC-B1",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "status": "active",
+      "contractAmount": 210000,
+      "retentionAmount": 10500,
+      "fulfillmentPercent": 30
+    }
+  ],
+  "invoices": [
+    {
+      "id": "GB26-INV-A1-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "issuedAt": "2026-09-25",
+      "status": "paid",
+      "lines": [
+        {
+          "description": "Progress 1",
+          "quantity": 1,
+          "unitPrice": 48000
+        }
+      ],
+      "taxes": [
+        {
+          "name": "Sales tax",
+          "ratePercent": 8.875
+        }
+      ],
+      "discounts": []
+    },
+    {
+      "id": "GB26-INV-A1-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "issuedAt": "2026-10-26",
+      "status": "partially_paid",
+      "lines": [
+        {
+          "description": "Progress 2",
+          "quantity": 1,
+          "unitPrice": 72000
+        },
+        {
+          "description": "Dock CO",
+          "quantity": 1,
+          "unitPrice": 12000
+        }
+      ],
+      "taxes": [
+        {
+          "name": "Sales tax",
+          "ratePercent": 8.875
+        }
+      ],
+      "discounts": [
+        {
+          "name": "Prompt pay",
+          "amount": 500
+        }
+      ]
+    },
+    {
+      "id": "GB26-INV-A2-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "issuedAt": "2026-10-10",
+      "status": "issued",
+      "lines": [
+        {
+          "description": "Retrofit 1",
+          "quantity": 3,
+          "unitPrice": 333.33
+        },
+        {
+          "description": "Probe",
+          "quantity": 7,
+          "unitPrice": 10.005
+        }
+      ],
+      "taxes": [
+        {
+          "name": "Tax",
+          "ratePercent": 7.25
+        }
+      ],
+      "discounts": []
+    },
+    {
+      "id": "GB26-INV-A3-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "issuedAt": "2026-10-31",
+      "status": "paid",
+      "lines": [
+        {
+          "description": "Final",
+          "quantity": 1,
+          "unitPrice": 99999.99
+        }
+      ],
+      "taxes": [],
+      "discounts": []
+    },
+    {
+      "id": "GB26-INV-A3-VOID",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "issuedAt": "2026-10-15",
+      "status": "voided",
+      "lines": [
+        {
+          "description": "Issued in error",
+          "quantity": 1,
+          "unitPrice": 5000
+        }
+      ],
+      "taxes": [],
+      "discounts": []
+    },
+    {
+      "id": "GB26-INV-A1-DRAFT",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "issuedAt": "2026-11-18",
+      "status": "draft",
+      "lines": [
+        {
+          "description": "Progress 3 (draft)",
+          "quantity": 1,
+          "unitPrice": 30000
+        }
+      ],
+      "taxes": [
+        {
+          "name": "Sales tax",
+          "ratePercent": 8.875
+        }
+      ],
+      "discounts": []
+    },
+    {
+      "id": "GB26-INV-B1-01",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "issuedAt": "2026-09-30",
+      "status": "partially_paid",
+      "lines": [
+        {
+          "description": "Core 1",
+          "quantity": 1,
+          "unitPrice": 125000
+        }
+      ],
+      "taxes": [
+        {
+          "name": "VAT",
+          "ratePercent": 5
+        }
+      ],
+      "discounts": []
+    },
+    {
+      "id": "GB26-INV-C1-01",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "issuedAt": "2026-10-28",
+      "status": "issued",
+      "lines": [
+        {
+          "description": "Pavilion 1",
+          "quantity": 2,
+          "unitPrice": 4400.005
+        }
+      ],
+      "taxes": [
+        {
+          "name": "GST",
+          "ratePercent": 10
+        }
+      ],
+      "discounts": [
+        {
+          "name": "Goodwill",
+          "amount": 0.01
+        }
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": "GB26-PAY-A-01",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "invoiceId": "GB26-INV-A1-01",
+      "kind": "remittance",
+      "status": "paid",
+      "amount": 52260,
+      "paidAt": "2026-10-03"
+    },
+    {
+      "id": "GB26-PAY-A-02",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "invoiceId": "GB26-INV-A1-02",
+      "kind": "installment",
+      "status": "paid",
+      "amount": 40000,
+      "paidAt": "2026-10-30"
+    },
+    {
+      "id": "GB26-PAY-A-03",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "invoiceId": "GB26-INV-A1-02",
+      "kind": "installment",
+      "status": "paid",
+      "amount": 10000,
+      "paidAt": "2026-11-02"
+    },
+    {
+      "id": "GB26-PAY-A-04",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "invoiceId": "GB26-INV-A3-01",
+      "kind": "remittance",
+      "status": "paid",
+      "amount": 99999.99,
+      "paidAt": "2026-11-10"
+    },
+    {
+      "id": "GB26-PAY-A-05",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "invoiceId": "GB26-INV-A1-01",
+      "kind": "refund",
+      "status": "paid",
+      "amount": 260,
+      "paidAt": "2026-10-12"
+    },
+    {
+      "id": "GB26-PAY-A-06",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "invoiceId": "GB26-INV-A2-01",
+      "kind": "remittance",
+      "status": "pending",
+      "amount": 500,
+      "paidAt": null
+    },
+    {
+      "id": "GB26-PAY-A-07",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "invoiceId": null,
+      "kind": "customer_receipt",
+      "status": "paid",
+      "amount": 777.77,
+      "paidAt": "2026-10-15"
+    },
+    {
+      "id": "GB26-PAY-A-08",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "invoiceId": null,
+      "kind": "wire",
+      "status": "paid",
+      "amount": 1234.56,
+      "paidAt": "2026-11-05"
+    },
+    {
+      "id": "GB26-PAY-A-09",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "invoiceId": "GB26-INV-A1-01",
+      "kind": "remittance",
+      "status": "voided",
+      "amount": 9999,
+      "paidAt": "2026-10-04"
+    },
+    {
+      "id": "GB26-PAY-A-10",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "invoiceId": null,
+      "kind": "expense",
+      "status": "paid",
+      "amount": 12500,
+      "paidAt": "2026-09-28"
+    },
+    {
+      "id": "GB26-PAY-A-11",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "invoiceId": null,
+      "kind": "expense",
+      "status": "paid",
+      "amount": 9000,
+      "paidAt": "2026-10-15"
+    },
+    {
+      "id": "GB26-PAY-A-12",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A1",
+      "invoiceId": null,
+      "kind": "expense",
+      "status": "paid",
+      "amount": 9000,
+      "paidAt": "2026-11-12"
+    },
+    {
+      "id": "GB26-PAY-A-13",
+      "companyId": "GB26-CO-A",
+      "projectId": null,
+      "invoiceId": null,
+      "kind": "expense",
+      "status": "paid",
+      "amount": 3200,
+      "paidAt": "2026-09-30"
+    },
+    {
+      "id": "GB26-PAY-A-14",
+      "companyId": "GB26-CO-A",
+      "projectId": null,
+      "invoiceId": null,
+      "kind": "expense",
+      "status": "paid",
+      "amount": 3200,
+      "paidAt": "2026-10-31"
+    },
+    {
+      "id": "GB26-PAY-A-15",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A2",
+      "invoiceId": null,
+      "kind": "expense",
+      "status": "paid",
+      "amount": 4500.25,
+      "paidAt": "2026-10-09"
+    },
+    {
+      "id": "GB26-PAY-A-16",
+      "companyId": "GB26-CO-A",
+      "projectId": "GB26-P-A3",
+      "invoiceId": null,
+      "kind": "expense",
+      "status": "pending",
+      "amount": 800,
+      "paidAt": null
+    },
+    {
+      "id": "GB26-PAY-B-01",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "invoiceId": "GB26-INV-B1-01",
+      "kind": "remittance",
+      "status": "paid",
+      "amount": 60000,
+      "paidAt": "2026-10-20"
+    },
+    {
+      "id": "GB26-PAY-B-02",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "invoiceId": "GB26-INV-B1-01",
+      "kind": "reversal",
+      "status": "paid",
+      "amount": 1000,
+      "paidAt": "2026-10-22"
+    },
+    {
+      "id": "GB26-PAY-B-03",
+      "companyId": "GB26-CO-B",
+      "projectId": "GB26-P-B1",
+      "invoiceId": null,
+      "kind": "expense",
+      "status": "paid",
+      "amount": 63000,
+      "paidAt": "2026-10-25"
+    },
+    {
+      "id": "GB26-PAY-B-04",
+      "companyId": "GB26-CO-B",
+      "projectId": null,
+      "invoiceId": null,
+      "kind": "expense",
+      "status": "confirmed",
+      "amount": 2100,
+      "paidAt": "2026-10-31"
+    },
+    {
+      "id": "GB26-PAY-C-01",
+      "companyId": "GB26-CO-C",
+      "projectId": "GB26-P-C1",
+      "invoiceId": null,
+      "kind": "internal",
+      "status": "succeeded",
+      "amount": 1500,
+      "paidAt": "2026-11-03"
+    }
+  ],
+  "scheduleItems": [
+    {
+      "id": "GB26-T-A1-1",
+      "projectId": "GB26-P-A1",
+      "name": "Item A1.1",
+      "weight": 20,
+      "completed": true,
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-28"
+    },
+    {
+      "id": "GB26-T-A1-2",
+      "projectId": "GB26-P-A1",
+      "name": "Item A1.2",
+      "weight": 30,
+      "completed": true,
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-28"
+    },
+    {
+      "id": "GB26-T-A1-3",
+      "projectId": "GB26-P-A1",
+      "name": "Item A1.3",
+      "weight": 25,
+      "completed": false,
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-28"
+    },
+    {
+      "id": "GB26-T-A1-4",
+      "projectId": "GB26-P-A1",
+      "name": "Item A1.4",
+      "weight": 25,
+      "completed": false,
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-28"
+    },
+    {
+      "id": "GB26-T-A2-1",
+      "projectId": "GB26-P-A2",
+      "name": "Item A2.1",
+      "weight": 33.33,
+      "completed": true,
+      "startDate": "2026-09-01",
+      "endDate": "2026-12-31"
+    },
+    {
+      "id": "GB26-T-A2-2",
+      "projectId": "GB26-P-A2",
+      "name": "Item A2.2",
+      "weight": 33.33,
+      "completed": false,
+      "startDate": "2026-09-01",
+      "endDate": "2026-12-31"
+    },
+    {
+      "id": "GB26-T-A2-3",
+      "projectId": "GB26-P-A2",
+      "name": "Item A2.3",
+      "weight": 33.34,
+      "completed": false,
+      "startDate": "2026-09-01",
+      "endDate": "2026-12-31"
+    },
+    {
+      "id": "GB26-T-A3-1",
+      "projectId": "GB26-P-A3",
+      "name": "Item A3.1",
+      "weight": 50,
+      "completed": true,
+      "startDate": "2026-09-01",
+      "endDate": "2026-10-31"
+    },
+    {
+      "id": "GB26-T-A3-2",
+      "projectId": "GB26-P-A3",
+      "name": "Item A3.2",
+      "weight": 50,
+      "completed": true,
+      "startDate": "2026-09-01",
+      "endDate": "2026-10-31"
+    },
+    {
+      "id": "GB26-T-B1-1",
+      "projectId": "GB26-P-B1",
+      "name": "Item B1.1",
+      "weight": 10,
+      "completed": true,
+      "startDate": "2026-08-15",
+      "endDate": "2027-06-30"
+    },
+    {
+      "id": "GB26-T-B1-2",
+      "projectId": "GB26-P-B1",
+      "name": "Item B1.2",
+      "weight": 15,
+      "completed": true,
+      "startDate": "2026-08-15",
+      "endDate": "2027-06-30"
+    },
+    {
+      "id": "GB26-T-B1-3",
+      "projectId": "GB26-P-B1",
+      "name": "Item B1.3",
+      "weight": 20,
+      "completed": false,
+      "startDate": "2026-08-15",
+      "endDate": "2027-06-30"
+    },
+    {
+      "id": "GB26-T-B1-4",
+      "projectId": "GB26-P-B1",
+      "name": "Item B1.4",
+      "weight": 15,
+      "completed": false,
+      "startDate": "2026-08-15",
+      "endDate": "2027-06-30"
+    },
+    {
+      "id": "GB26-T-B1-5",
+      "projectId": "GB26-P-B1",
+      "name": "Item B1.5",
+      "weight": 10,
+      "completed": false,
+      "startDate": "2026-08-15",
+      "endDate": "2027-06-30"
+    },
+    {
+      "id": "GB26-T-C1-1",
+      "projectId": "GB26-P-C1",
+      "name": "Item C1.1",
+      "weight": 40,
+      "completed": false,
+      "startDate": "2026-09-01",
+      "endDate": "2027-03-31"
+    },
+    {
+      "id": "GB26-T-C1-2",
+      "projectId": "GB26-P-C1",
+      "name": "Item C1.2",
+      "weight": 60,
+      "completed": false,
+      "startDate": "2026-09-01",
+      "endDate": "2027-03-31"
+    }
+  ],
+  "dailyReports": [
+    {
+      "id": "GB26-DR-A1-01",
+      "projectId": "GB26-P-A1",
+      "companyId": "GB26-CO-A",
+      "date": "2026-10-30",
+      "status": "published",
+      "completedScheduleItemIds": [
+        "GB26-T-A1-3"
+      ],
+      "author": "GB26-W-A01"
+    },
+    {
+      "id": "GB26-DR-A1-02",
+      "projectId": "GB26-P-A1",
+      "companyId": "GB26-CO-A",
+      "date": "2026-11-05",
+      "status": "pending",
+      "completedScheduleItemIds": [
+        "GB26-T-A1-4"
+      ],
+      "author": "GB26-W-A03"
+    },
+    {
+      "id": "GB26-DR-A2-01",
+      "projectId": "GB26-P-A2",
+      "companyId": "GB26-CO-A",
+      "date": "2026-11-04",
+      "status": "published",
+      "completedScheduleItemIds": [
+        "GB26-T-A2-2",
+        "GB26-T-NOPE"
+      ],
+      "author": "GB26-W-A05"
+    },
+    {
+      "id": "GB26-DR-B1-01",
+      "projectId": "GB26-P-B1",
+      "companyId": "GB26-CO-B",
+      "date": "2026-10-15",
+      "status": "returned",
+      "completedScheduleItemIds": [
+        "GB26-T-B1-3"
+      ],
+      "author": "GB26-W-B01"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "GB26-TASK-01",
+      "projectId": "GB26-P-A1",
+      "companyId": "GB26-CO-A",
+      "assigneeId": "GB26-W-A01",
+      "date": "2026-10-28",
+      "title": "Formwork level 2",
+      "status": "done"
+    },
+    {
+      "id": "GB26-TASK-02",
+      "projectId": "GB26-P-A1",
+      "companyId": "GB26-CO-A",
+      "assigneeId": "GB26-W-A03",
+      "date": "2026-11-03",
+      "title": "Rebar inspection",
+      "status": "open"
+    },
+    {
+      "id": "GB26-TASK-03",
+      "projectId": "GB26-P-A2",
+      "companyId": "GB26-CO-A",
+      "assigneeId": "GB26-W-A05",
+      "date": "2026-11-04",
+      "title": "Pipe pressure test",
+      "status": "in_progress"
+    },
+    {
+      "id": "GB26-TASK-04",
+      "projectId": "GB26-P-B1",
+      "companyId": "GB26-CO-B",
+      "assigneeId": "GB26-W-B02",
+      "date": "2026-10-14",
+      "title": "Core pour",
+      "status": "done"
+    },
+    {
+      "id": "GB26-TASK-05",
+      "projectId": "GB26-P-C1",
+      "companyId": "GB26-CO-C",
+      "assigneeId": "GB26-W-C01",
+      "date": "2026-11-02",
+      "title": "Footings",
+      "status": "open"
+    }
+  ]
+}
