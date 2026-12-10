@@ -1,3 +1,11 @@
+# XBuild — AI 原生工程管理平台
+
+[技術架構：App、AI、資料庫與公式](ENGINEERING_DESIGN.md)
+
+整合工程管理、出勤薪資、合約及財務；AI 設計將自然語言解析與確定性業務計算分離，並透過工具權限及確認機制控制操作。公開展示為較早版本，正式 AI 尚未通過驗收。
+
+## 原作品集說明與發布歷史
+
 # XBuil 整合式營建工程與企業管理平台
 
 [English](README.md) · [使用指南](USER_GUIDE.md) · [系統架構](ARCHITECTURE.md)
