@@ -51,3 +51,7 @@ Phase 4 私人開發分支已同步，據 CI 回報 476 個測試檔案、3,662 
 | AI 使用、Token 與成本 | [AI Usage & Cost](AI_USAGE_COST.md) |
 | 測試資料與方法 | [Testing](TESTING.md) |
 | Phase 4 變更 | [Changelog](PHASE4_CHANGELOG.md) |
+
+## 工程技術案例
+
+[工程流程與虛構資料示例](ENGINEERING_WORKFLOWS.md)：跨模組資料流、財務公式與驗證界線，不代表正式環境已通過驗收。
