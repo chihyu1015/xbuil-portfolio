@@ -1,3 +1,11 @@
+# XBuild — AI-Native Construction Business Management Platform
+
+[Engineering design: App, AI, database and formulas](ENGINEERING_DESIGN.md)
+
+An independently developed construction management application connecting domain workflows with a developing AI tool architecture. The AI design is not a claim of production readiness.
+
+## Previous portfolio overview and release history
+
 # XBuil
 
 **Integrated Construction Business Management Platform**
