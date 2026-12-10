@@ -55,3 +55,7 @@ The private Phase 4 engineering branch has been published with reported passing 
 - [AI usage, tokens and cost model](AI_USAGE_COST.md)
 - [Testing strategy and synthetic data examples](TESTING.md)
 - [Phase 4 engineering changelog](PHASE4_CHANGELOG.md)
+
+## Engineering case studies
+
+[Engineering workflows and synthetic examples](ENGINEERING_WORKFLOWS.md) — illustrative data flows, financial calculations and validation boundaries; not production certification.
