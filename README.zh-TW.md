@@ -15,7 +15,7 @@ XBuil 將專案管理、工程現場、人員與薪資、報價合約、請款�
 | 商務管理 | 報價、合約、請款與 PDF 檢視 |
 | 財務管理 | 工程及公司財務、月報 |
 | 公司管理 | 成員、商務聯絡人、公告及設定 |
-| 協作 | Communication Hub、訊息、論壇、AI 助理介面（AI 執行尚未驗證） |
+| 協作 | Communication Hub、訊息、論壇，以及同一個 AI 助理。公開展示可以啟動畫面上的導覽。正式模型計分尚未認證 |
 | 使用體驗 | 中英文、桌面及手機響應式介面 |
 
 ## 技術架構
@@ -30,11 +30,7 @@ React 19、TypeScript 5.7、Vite 6、Tailwind CSS 4、React Router 7、i18next�
 
 ## Release verification / 發布驗證
 
-2026-11-26: the public demo was switched to the CI-passing release. Recorded local acceptance: 3,523 tests across 457 files; 42/42 mock browser E2E checks; production dependency audit reported zero known advisories at release time. Hosted runtime and cloud AI are not certified; development dependency advisories remain. Public browser role-by-role retesting is pending.
-
-## 最新工程展示（2026-12-03）
-
-Phase 4 私人開發分支已同步，據 CI 回報 476 個測試檔案、3,662 個測試通過。公開 Demo 仍為較早版本。Phase 5 本機 IC-1 有條件通過，尚未發布。
+2026-12-11：https://xbuild-demo.vercel.app/ 提供統一產品。頁面載入 `index-BsGON3Ao.js`。以 Admin 示範登入會進入虛構公司「XBuild 示範營造股份有限公司」。對助理說「幫我導覽 App」會啟動畫面上的導覽，有上一步、下一步與結束；下一步可從第 1 步進到第 2 步。該原始碼的本機單元驗證是 4,778 項通過、21 項略過。正式 AI 計分與託管生產不在這個展示裡。
 
 | 主題 | 文件 |
 |---|---|

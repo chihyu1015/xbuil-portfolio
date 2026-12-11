@@ -10,7 +10,7 @@
 - Node 20/jsdom compatibility repair for map placeholder hashing.
 
 ## Release state (2026-12-03)
-The private engineering branch was published and CI passed (reported 3,662 tests). The public demo remains a separate earlier release; Phase 4 was not deployed by that publication. No Phase 5 code was published or deployed.
+The private engineering branch was published and CI passed (reported 3,662 tests). That publication did not itself deploy the public demo. The demo was later updated to the unified product on 2026-12-11. Formal AI scoring and hosted production remain outside this demo.
 
 ## Known limitations
 AI holdout intent 50% versus 95% target; voice recordings not executed; localization remains incomplete despite 240/240 layout checks; map provider selection and device GPS remain open. Payroll bootstrap performance and test readiness remain technical debt. Hosted production and live AI are not approved.

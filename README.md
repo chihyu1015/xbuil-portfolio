@@ -17,7 +17,7 @@ XBuil connects project management, field operations, workforce and payroll, cont
 | Commercial | Quotations, contracts, invoices and PDF views |
 | Finance | Project and company financial views, monthly reports |
 | Company | Members, business contacts, announcements and settings |
-| Collaboration | Communication Hub, messages, forum and AI assistant interface (AI runtime not verified) |
+| Collaboration | Communication Hub, messages, forum, and one AI assistant. The public demo can start an on-screen tour. Formal model scoring is not certified |
 | Experience | Traditional Chinese and English, responsive desktop/mobile layout |
 
 ## Technology
@@ -36,11 +36,11 @@ This repository contains public-facing documentation only. Application source co
 
 ## Release verification / 發布驗證
 
-2026-11-26: the public demo was switched to the CI-passing release. Recorded local acceptance: 3,523 tests across 457 files; 42/42 mock browser E2E checks; production dependency audit reported zero known advisories at release time. Hosted runtime and cloud AI are not certified; development dependency advisories remain. Public browser role-by-role retesting is pending.
+2026-12-11: https://xbuild-demo.vercel.app/ serves the unified product. The page loads `index-BsGON3Ao.js`. Admin demo login opens the fictional company「XBuild 示範營造股份有限公司」. Asking「幫我導覽 App」starts the on-screen tour; Back, Next and Close were present, and Next moved from step 1 to step 2. Local unit verification of that source recorded 4,778 passed and 21 skipped. Formal AI scoring and hosted production are not part of this demo.
 
 ## Engineering portfolio update — 2026-12-03
 
-The private Phase 4 engineering branch has been published with reported passing CI (476 test files, 3,662 tests). The public demo remains an earlier release. Phase 5 IC-1 has conditional local acceptance only; it is not deployed.
+Earlier Phase 4 CI reported 476 test files and 3,662 tests. The public demo now serves the later unified build described above. That publication is a fictional demo, not hosted production.
 
 - [Security, privacy and permissions](SECURITY_PRIVACY.md)
 - [AI architecture and capability status](AI_ARCHITECTURE.md)

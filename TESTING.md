@@ -3,6 +3,8 @@
 ## Engineering verification
 Phase 4 published engineering checkpoint (2026-12-03): 476 test files, 3,662 tests passed in reported GitHub CI; typecheck, lint, demo/production/hosted-placeholder builds and bundle guards passed. Production dependency audit reported zero vulnerabilities at that run. A negative build control rejects hosted configuration in the demo. Hosted placeholder build is not a live database test.
 
+2026-12-11 public demo: the unified source used for https://xbuild-demo.vercel.app/ recorded 4,778 unit tests passed and 21 skipped in local verification. That count does not replace the earlier Phase 4 CI record, and it does not certify hosted production or sealed AI scoring.
+
 Local Phase 4 acceptance includes 23 UAT IDs (20 pass, 1 fail, 1 blocked, 1 not applicable in the final append-only run), 240 localization page checks, and 33 historical bundle findings reproduced by a negative control. Original failures are retained; passing equivalents are separately documented. A bounded ledger-readiness wait is not proof of business settlement completion.
 
 ## AI evaluation data
