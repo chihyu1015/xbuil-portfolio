@@ -6,8 +6,6 @@ An independently developed construction management application connecting domain
 
 ## Previous portfolio overview and release history
 
-# XBuil
-
 **Integrated Construction Business Management Platform**
 
 [繁體中文](README.zh-TW.md) · [User guide](USER_GUIDE.md) · [Architecture](ARCHITECTURE.md)
