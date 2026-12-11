@@ -4,6 +4,23 @@
 
 An independently developed construction management application connecting domain workflows with a developing AI tool architecture. The AI design is not a claim of production readiness.
 
+## Product showcase
+
+[Explore the interactive demo](https://xbuild-demo.vercel.app/) · [Role-based workflows](ROLE_WORKFLOWS.md) · [Engineering case studies](ENGINEERING_WORKFLOWS.md)
+
+```mermaid
+flowchart LR
+  UI[Web interface] --> D[Domain workflows]
+  AI[AI assistant design] --> G[Authorization and tool gateway]
+  G --> D
+  D --> C[Deterministic calculations]
+  D --> S[Data access layer]
+  S --> L[Browser-local demo]
+  S --> P[PostgreSQL integration design]
+```
+
+Conceptual architecture; not a deployed topology. The project demonstrates the separation of conversational AI from authoritative business calculations, role-aware data access and independent validation. Source synchronization does not establish a new public release; the demo remains an earlier preview until deployment and acceptance are verified.
+
 ## Previous portfolio overview and release history
 
 **Integrated Construction Business Management Platform**
