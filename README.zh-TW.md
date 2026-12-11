@@ -4,9 +4,26 @@
 
 整合工程管理、出勤薪資、合約及財務；AI 設計將自然語言解析與確定性業務計算分離，並透過工具權限及確認機制控制操作。公開展示為較早版本，正式 AI 尚未通過驗收。
 
+## 產品展示
+
+[互動式 Demo](https://xbuild-demo.vercel.app/) · [角色操作流程](ROLE_WORKFLOWS.md) · [工程技術案例](ENGINEERING_WORKFLOWS.md)
+
+```mermaid
+flowchart LR
+  UI[網頁介面] --> D[業務流程]
+  AI[AI 助理設計] --> G[權限與工具閘道]
+  G --> D
+  D --> C[確定性業務計算]
+  D --> S[資料存取層]
+  S --> L[瀏覽器本機展示]
+  S --> P[PostgreSQL 整合設計]
+```
+
+此圖為概念架構，非正式部署拓樸。核心設計為自然語言 AI 與權威業務計算分離、角色權限控管及獨立驗證。原始碼同步不等於新版公開發布；正式部署及驗收確認前，公開 Demo 仍為較早的預覽版本。
+
 ## 原作品集說明與發布歷史
 
-# XBuil 整合式營建工程與企業管理平台
+### XBuil 整合式營建工程與企業管理平台
 
 [English](README.md) · [使用指南](USER_GUIDE.md) · [系統架構](ARCHITECTURE.md)
 
