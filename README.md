@@ -38,6 +38,12 @@ This repository contains public-facing documentation only. Application source co
 
 2026-12-11: https://xbuild-demo.vercel.app/ serves the unified product. The page loads `index-BsGON3Ao.js`. Admin demo login opens the fictional company「XBuild 示範營造股份有限公司」. Asking「幫我導覽 App」starts the on-screen tour; Back, Next and Close were present, and Next moved from step 1 to step 2. Local unit verification of that source recorded 4,778 passed and 21 skipped. Formal AI scoring and hosted production are not part of this demo.
 
+## Two versions
+
+The public site above is the 2026-12-11 demo. A later private development milestone exists in the private repository and is not this demo. This page does not publish that source, its schema, or its credentials.
+
+Implemented in the public demo: project, field, payroll, contract, invoice, and company-finance screens, plus one assistant that can start an on-screen tour. Not finished: hosted production, certified model scoring, and OCR, vision, or voice models.
+
 ## Engineering portfolio update — 2026-12-03
 
 Earlier Phase 4 CI reported 476 test files and 3,662 tests. The public demo now serves the later unified build described above. That publication is a fictional demo, not hosted production.
