@@ -47,3 +47,9 @@ Earlier Phase 4 CI reported 476 test files and 3,662 tests. The public demo now 
 - [AI usage, tokens and cost model](AI_USAGE_COST.md)
 - [Testing strategy and synthetic data examples](TESTING.md)
 - [Phase 4 engineering changelog](PHASE4_CHANGELOG.md)
+
+## Engineering design and validation
+
+[Application, AI and data design](ENGINEERING_DESIGN.md) · [Engineering workflows and synthetic examples](ENGINEERING_WORKFLOWS.md)
+
+The design separates language interpretation from authoritative business calculations and constrains tool actions through role checks and confirmation. The release record above is retained from the existing README, not independently reverified in this documentation review. Later remediation candidates, full business lifecycle, hosted RLS and formal AI evaluation remain subject to independent acceptance.

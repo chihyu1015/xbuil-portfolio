@@ -39,3 +39,9 @@ React 19、TypeScript 5.7、Vite 6、Tailwind CSS 4、React Router 7、i18next�
 | AI 使用、Token 與成本 | [AI Usage & Cost](AI_USAGE_COST.md) |
 | 測試資料與方法 | [Testing](TESTING.md) |
 | Phase 4 變更 | [Changelog](PHASE4_CHANGELOG.md) |
+
+## 工程設計與驗證方法
+
+[技術架構](ENGINEERING_DESIGN.md) · [工程流程與虛構案例](ENGINEERING_WORKFLOWS.md)
+
+AI 自然語言解析與權威業務計算分離；角色權限及確認機制限制工具操作。上述發布紀錄沿用既有 README，本次文件改版未重新驗證線上部署。後續修復候選、完整業務生命週期、Hosted RLS 與正式 AI 評估仍待獨立驗收。
