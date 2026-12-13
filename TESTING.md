@@ -1,6 +1,14 @@
 # Testing and evaluation / 測試與驗證
 
-## Engineering verification
+## 2026-12-12 demo checks
+
+The public demo returned HTTP 200. Local checks of the product changes passed TypeScript, the demo build, lint on six changed files and 40 focused tests in five files. These checks cover selected workflows. They do not measure overall AI accuracy or certify a hosted deployment.
+
+To reproduce the financial check, compare the same month and scope in the UI, Excel and PDF. For a draft, verify a double click produces one pending record and that switching to an unsupported image clears the prior value. A model timeout with a correct fallback counts as a fallback.
+
+本輪為局部回歸。正式付款、跨帳號並行操作、OCR、真實麥克風及模型獨立驗收另行追蹤。
+
+## Historical engineering verification
 Phase 4 published engineering checkpoint (2026-12-03): 476 test files, 3,662 tests passed in reported GitHub CI; typecheck, lint, demo/production/hosted-placeholder builds and bundle guards passed. Production dependency audit reported zero vulnerabilities at that run. A negative build control rejects hosted configuration in the demo. Hosted placeholder build is not a live database test.
 
 2026-12-11 public demo: the unified source used for https://xbuild-demo.vercel.app/ recorded 4,778 unit tests passed and 21 skipped in local verification. That count does not replace the earlier Phase 4 CI record, and it does not certify hosted production or sealed AI scoring.
@@ -38,3 +46,4 @@ Use independent expected values, positive/negative controls, role and resource m
 Phase 5 IC-1: reported 489 passing files, 3,812 passing tests and one skipped opt-in test at its frozen candidate only. Independent decision: conditional local acceptance; later document changes are outside that run. Real audio, real-photo accuracy, hosted RLS and paid AI remain unverified.
 
 繁中摘要：區分單元、整合、瀏覽器、負向測試及獨立 AI 評估。保留失敗紀錄；合成資料不代表真實環境準確率。
+

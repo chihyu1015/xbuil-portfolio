@@ -20,16 +20,11 @@ Use Settings to select Traditional Chinese or English. The local release report 
 
 App demo sign-in is required. Data is browser-local, not shared across devices or visitors. Do not clear storage unless you intend to discard your local demo changes. Report unexpected results with role, route, viewport, steps and screenshot without real personal data.
 
-## Release verification / 發布驗證
+## Check an export / 核對月報
 
-2026-12-11: https://xbuild-demo.vercel.app/ serves the unified product. The page loads `index-BsGON3Ao.js`. Admin demo login opens the fictional company「XBuild 示範營造股份有限公司」. Asking「幫我導覽 App」starts the on-screen tour; Back, Next and Close were present, and Next moved from step 1 to step 2. Local unit verification of that source recorded 4,778 passed and 21 skipped. Formal AI scoring and hosted production are not part of this demo.
+1. Open [the demo](https://xbuild-demo.vercel.app/) as Admin. Go to 公司營運 → 公司月報.
+2. Select 2026-09 and 全部工程. Compare the company, month, currency and operating result in Excel with the screen. Check the PDF visually, as it may contain an image of the page.
+3. Choose one project and download again. Check the project identifier and cost. A project report covers only that project.
+4. If the download controls are hidden, verify the active role. An empty period may show 無資料. Avoid using a blank report as proof of zero outstanding payments.
 
-## Engineering portfolio update — 2026-12-03
-
-Earlier Phase 4 CI reported 476 test files and 3,662 tests. The public demo now serves the later unified build described above. That publication is a fictional demo, not hosted production.
-
-- [Security, privacy and permissions](SECURITY_PRIVACY.md)
-- [AI architecture and capability status](AI_ARCHITECTURE.md)
-- [AI usage, tokens and cost model](AI_USAGE_COST.md)
-- [Testing strategy and synthetic data examples](TESTING.md)
-- [Phase 4 engineering changelog](PHASE4_CHANGELOG.md)
+以相同月份與工程範圍核對畫面、Excel 及 PDF。若詢問 AI，請明確指定公司或工程與月份。答案有差異時，記錄篩選條件並回報，請勿據此付款。

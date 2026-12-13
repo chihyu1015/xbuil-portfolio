@@ -1,10 +1,10 @@
-# XBuil
+# XBuild
 
 **Integrated Construction Business Management Platform**
 
 [繁體中文](README.zh-TW.md) · [User guide](USER_GUIDE.md) · [Architecture](ARCHITECTURE.md)
 
-XBuil connects project management, field operations, workforce and payroll, contracts, invoicing and company finance in a bilingual web application. It is designed for construction company administrators, field workers and project owners.
+XBuild connects project management, field operations, workforce and payroll, contracts, invoicing and company finance in a bilingual web application. It is designed for construction company administrators, field workers and project owners.
 
 [Live demo](https://xbuild-demo.vercel.app/) — public interactive preview. Fictional browser-local data only.
 
@@ -34,22 +34,16 @@ Choose Admin, Worker or Owner using the one-click demo login. No registration is
 
 This repository contains public-facing documentation only. Application source code is private. The demo is not a certified production system; business logic, performance and hosted security validation remain separate.
 
-## Release verification / 發布驗證
+## Try a monthly close
 
-2026-12-11: https://xbuild-demo.vercel.app/ serves the unified product. The page loads `index-BsGON3Ao.js`. Admin demo login opens the fictional company「XBuild 示範營造股份有限公司」. Asking「幫我導覽 App」starts the on-screen tour; Back, Next and Close were present, and Next moved from step 1 to step 2. Local unit verification of that source recorded 4,778 passed and 21 skipped. Formal AI scoring and hosted production are not part of this demo.
+Sign in as Admin and select September 2026 in the company monthly report. Compare all projects with one project, then download Excel and PDF. The sample below shows how a project cost changes the company result.
 
-## Two versions
+| Example (TWD) | Recognized revenue | Project costs | Company overhead | Operating result |
+|---|---:|---:|---:|---:|
+| September sample | 0 | 1,362 | 0 | −1,362 |
 
-The public site above is the 2026-12-11 demo. A later private development milestone exists in the private repository and is not this demo. This page does not publish that source, its schema, or its credentials.
+The outstanding 1,362 is a payment status. Counting it as a second expense would double the loss. Local edits may change your figures.
 
-Implemented in the public demo: project, field, payroll, contract, invoice, and company-finance screens, plus one assistant that can start an on-screen tour. Not finished: hosted production, certified model scoring, and OCR, vision, or voice models.
+[Walkthrough](USER_GUIDE.md) · [Verification scope](TESTING.md) · [AI architecture](AI_ARCHITECTURE.md)
 
-## Engineering portfolio update — 2026-12-03
-
-Earlier Phase 4 CI reported 476 test files and 3,662 tests. The public demo now serves the later unified build described above. That publication is a fictional demo, not hosted production.
-
-- [Security, privacy and permissions](SECURITY_PRIVACY.md)
-- [AI architecture and capability status](AI_ARCHITECTURE.md)
-- [AI usage, tokens and cost model](AI_USAGE_COST.md)
-- [Testing strategy and synthetic data examples](TESTING.md)
-- [Phase 4 engineering changelog](PHASE4_CHANGELOG.md)
+Updated 2026-12-12. The public demo runs on fictional local data. An expense proposal still needs review. Live payments, scanned-receipt recognition and independent AI acceptance remain outside the verified scope.

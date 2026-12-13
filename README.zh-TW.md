@@ -1,8 +1,8 @@
-# XBuil 整合式營建工程與企業管理平台
+# XBuild 整合式營建工程與企業管理平台
 
 [English](README.md) · [使用指南](USER_GUIDE.md) · [系統架構](ARCHITECTURE.md)
 
-XBuil 將專案管理、工程現場、人員與薪資、報價合約、請款及公司財務整合於同一套繁體中文與英文網頁應用程式，服務管理員、現場工人與業主。
+XBuild 將專案管理、工程現場、人員與薪資、報價合約、請款及公司財務整合於同一套繁體中文與英文網頁應用程式，服務管理員、現場工人與業主。
 
 [公開線上展示](https://xbuild-demo.vercel.app/)：使用虛構且獨立儲存在瀏覽器的資料。
 
@@ -28,20 +28,10 @@ React 19、TypeScript 5.7、Vite 6、Tailwind CSS 4、React Router 7、i18next�
 
 本 Repository 僅提供公開介紹文件，原始碼保持私人。展示版不代表正式系統已通過完整驗證。
 
-## Release verification / 發布驗證
+## 用月報核對工程成本
 
-2026-12-11：https://xbuild-demo.vercel.app/ 提供統一產品。頁面載入 `index-BsGON3Ao.js`。以 Admin 示範登入會進入虛構公司「XBuild 示範營造股份有限公司」。對助理說「幫我導覽 App」會啟動畫面上的導覽，有上一步、下一步與結束；下一步可從第 1 步進到第 2 步。該原始碼的本機單元驗證是 4,778 項通過、21 項略過。正式 AI 計分與託管生產不在這個展示裡。
+以管理員登入，進入公司月報，選 2026 年 9 月與全部工程。範例收入為 0 元，工程成本 1,362 元，公司成本 0 元，營業盈餘為 −1,362 元。待付的 1,362 元已計入成本，請勿重複扣款。切到單一工程後，可下載 Excel 與 PDF 對照。曾修改示範資料的瀏覽器可能顯示不同數值。
 
-## 兩個版本
+[展示流程](USER_GUIDE.md) · [作品介紹](PORTFOLIO.md) · [測試範圍](TESTING.md)
 
-上面的公開網站是 2026-12-11 的展示。私人儲存庫另有較新的開發里程碑，不是這個展示。本頁不公開該原始碼、資料結構或憑證。
-
-公開展示已有工程、現場、薪資、合約、請款與公司財務畫面，以及可以啟動導覽的同一個助理。尚未完成的是託管正式環境、已認證的模型計分，以及 OCR、影像或語音模型。
-
-| 主題 | 文件 |
-|---|---|
-| 隱私與權限 | [Security & Privacy](SECURITY_PRIVACY.md) |
-| AI 架構 | [AI Architecture](AI_ARCHITECTURE.md) |
-| AI 使用、Token 與成本 | [AI Usage & Cost](AI_USAGE_COST.md) |
-| 測試資料與方法 | [Testing](TESTING.md) |
-| Phase 4 變更 | [Changelog](PHASE4_CHANGELOG.md) |
+2026-12-12 更新。展示使用虛構資料，費用草稿仍須審核。正式付款、掃描收據辨識與獨立 AI 驗收尚未確認。
